@@ -1,0 +1,5 @@
+yolov8n-seg.pt
+images/
+results/
+runs/
+__pycache__/
