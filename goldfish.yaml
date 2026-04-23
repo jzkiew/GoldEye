@@ -1,0 +1,11 @@
+# GoldEye Goldfish Dataset
+path: C:/Users/jzkie/Downloads/GoldEye_New
+train: images/train
+val:   images/val
+
+nc: 4
+names:
+  0: wen
+  1: body
+  2: tail
+  3: dorsal_fin
